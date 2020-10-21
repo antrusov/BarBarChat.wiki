@@ -11,4 +11,6 @@ todo:
 ##### 4. Разное
 * http://localhost:5000/swagger - ссылка на сваггер
 * http://localhost:5000/users/123 - пример вызова метода api
+* https://medium.com/@agavatar/webapi-with-net-core-and-postgres-in-visual-studio-code-8b3587d12823
+* https://medium.com/faun/asp-net-core-entity-framework-core-with-postgresql-code-first-d99b909796d7
 
