@@ -9,5 +9,6 @@ todo:
 * Модель данных
 
 ##### 4. Разное
-http://localhost:5000/users/123 - ссылка на сваггер
+http://localhost:5000/swagger - ссылка на сваггер
+http://localhost:5000/users/123 - пример вызова метода api
 
