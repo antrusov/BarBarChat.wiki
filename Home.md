@@ -13,4 +13,10 @@ todo:
 * http://localhost:5000/users/123 - пример вызова метода api
 * https://medium.com/@agavatar/webapi-with-net-core-and-postgres-in-visual-studio-code-8b3587d12823
 * https://medium.com/faun/asp-net-core-entity-framework-core-with-postgresql-code-first-d99b909796d7
+* БД:
+** dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
+** dotnet add package NpgSql.EntityFrameworkCore.PostgreSQL.Design
+** dotnet add package Microsoft.EntityFrameworkCore.Design
+** dotnet tool install --global dotnet-ef
+** dotnet ef migrations add initial
 
