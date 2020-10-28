@@ -20,4 +20,5 @@ todo:
   * dotnet tool install --global dotnet-ef
   * dotnet ef migrations add initial
   * dotnet ef database update
+* лог: https://docs.microsoft.com/ru-ru/aspnet/core/fundamentals/logging/?view=aspnetcore-3.1
 
