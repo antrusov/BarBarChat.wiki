@@ -1,4 +1,11 @@
 ## Содержание
+##### 0. Доступы 
+* logs.barbarchat.ru admin/qWerRty1357642
+* dev.barbarchat.ru
+* test.barbarchat.ru
+* prod.barbarchat.ru
+
+
 ##### 1. Описание предметной области
 todo:
 
